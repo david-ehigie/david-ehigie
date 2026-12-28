@@ -19,23 +19,14 @@ I enjoy exploring security challenges, experimenting with emerging technologies,
 
 ## 🛠️ Technologies & Tools
 
-**Programming & Development**
-
-Python | SQL | Git | GitHub
-
-**Cybersecurity & Networking**
-
-Linux | Networking | DNS | Security Analysis | Vulnerability Assessment
-
-**AI & Machine Learning**
-
-Machine Learning | Deep Learning | Scikit-learn | TensorFlow
-
-**Blockchain & Web3**
-
-Blockchain Technology | Smart Contracts | Solidity | Web3 Security
-
-*This section reflects my technical interests and developing toolkit; proficiency varies across technologies.*
+| Category | Technologies & Tools |
+|---|---|
+| **Security & SIEM** | Wazuh, Splunk, Wireshark, Nessus, Metasploit, Kali Linux |
+| **Digital Forensics** | FTK Imager, Autopsy, Tableau |
+| **Programming & Databases** | Python, SQL, Bash, Git |
+| **AI & Machine Learning** | TensorFlow, Keras, Scikit-learn |
+| **Blockchain & Web3** | Solidity (Basic), Smart Contracts, Web3 |
+| **Frameworks & Standards** | MITRE ATT&CK, NIST, ISO/IEC 27001 |
 
 ---
 
