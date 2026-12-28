@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hi, I'm David Toluwani Ehigie 👋
 
-<!--
-**david-ehigie/david-ehigie** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Cybersecurity Specialist | AI Security | SOC Analytics & GRC**
 
-Here are some ideas to get you started:
+I focus on building and evaluating practical security systems—bridging hands-on defensive operations, machine learning for threat detection, and governance frameworks.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🔍 Core Focus Areas
+- **Security Operations & Digital Forensics:** SIEM log monitoring, alert triage, network traffic analysis, vulnerability assessment, and forensic disk imaging.
+- **AI-Driven Cybersecurity:** Deep learning and machine learning models for phishing detection and anomaly detection in distributed networks.
+- **Governance, Risk & Compliance (GRC) & IAM:** Security governance, risk-based assessment frameworks, ISO/IEC 27001, NIST, and Identity & Access Management.
+- **Blockchain & Web3 Security:** Threat modeling, distributed systems security, and anomaly detection across blockchain transaction networks.
+
+---
+
+### 🛠️ Technical Stack & Tools
+| Category | Technologies & Frameworks |
+| :--- | :--- |
+| **Security & SIEM** | Wazuh, Splunk, Wireshark, Nessus, Metasploit, Kali Linux, Active Directory |
+| **Digital Forensics** | FTK Imager, Autopsy, TX1 Tableau |
+| **Languages & ML** | Python, SQL, Bash, R, Solidity (Basic), TensorFlow, Keras, Scikit-learn |
+| **Frameworks** | MITRE ATT&CK, NIST, ISO/IEC 27001 |
+
+---
+
+### 📜 Selected Certifications
+- **ISC2** Certified in Cybersecurity (CC)
+- **ISO/IEC 27001** Information Security Associate
+- **Cisco** Endpoint Security & Introduction to CyberOps
+- **AWS** Cloud Foundations & Machine Learning Foundations
+- **Google** AI Essentials
+
+---
+
+### 📫 Connect With Me
+- **Portfolio:** [david-ehigie.github.io/MyPortfolio](https://david-ehigie.github.io/MyPortfolio/)
+- **LinkedIn:** [linkedin.com/in/david-toluwani-ehigie](https://www.linkedin.com/in/david-toluwani-ehigie)
+- **Email:** ehigiedavid3@gmail.com
