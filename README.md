@@ -47,9 +47,10 @@ Here are some areas of work and experimentation I'm developing and exploring:
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=david-ehigie&show_icons=true&theme=default&hide_border=true)
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=david-ehigie&show_icons=true&theme=transparent&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=david-ehigie&layout=compact&theme=default&hide_border=true)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=david-ehigie&layout=compact&theme=transparent&hide_border=true)
+
 
 ---
 
