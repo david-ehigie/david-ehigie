@@ -49,7 +49,7 @@ Here are some areas of work and experimentation I'm developing and exploring:
 
 ![GitHub Stats](https://github-stats-extended.vercel.app/api?username=david-ehigie&show_icons=true&theme=transparent&hide_border=true)
 
-![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=david-ehigie&layout=compact&theme=transparent&hide_border=true)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=david-ehigie&layout=compact&theme=transparent&hide_border=true&hide=jupyter%20notebook)
 
 
 ---
